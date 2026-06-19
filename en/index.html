@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flyco Shaver | Official Website</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      color: #1f2937;
+      background: #f7f9fc;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1120px, 92%); margin: 0 auto; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.95);
+      border-bottom: 1px solid #e5e7eb;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+    }
+    .logo { font-size: 1.2rem; font-weight: 700; color: #0f172a; }
+    .nav-links { display: flex; gap: 18px; }
+    .nav-links a { color: #475569; font-size: 0.95rem; }
+    .lang-btn {
+      background: #0f172a;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+    .hero {
+      background: linear-gradient(90deg, #eef7ff 0%, #fff7e8 100%);
+      padding: 80px 0;
+    }
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      line-height: 1.2;
+      margin-bottom: 18px;
+      color: #0f172a;
+    }
+    .hero p { color: #475569; font-size: 1rem; }
+    .hero-buttons { margin-top: 22px; display: flex; gap: 12px; }
+    .btn-primary, .btn-secondary {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .btn-primary { background: #0ea5a3; color: #fff; }
+    .btn-secondary { background: #fff; color: #0f172a; border: 1px solid #d1d5db; }
+    .hero-card {
+      background: #fff;
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+      text-align: center;
+    }
+    .hero-card img, .product-card img { max-width: 100%; }
+    section { padding: 72px 0; }
+    .section-title {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .section-title h2 {
+      font-size: 2rem;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    .section-title p { color: #64748b; max-width: 760px; margin: 0 auto; }
+    .feature-grid, .product-grid, .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .feature-card, .product-card, .team-card, .news-card, .info-card {
+      background: #fff;
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+    .feature-card h3, .product-card h3, .team-card h3, .news-card h3, .info-card h3 {
+      margin-bottom: 10px;
+      color: #0f172a;
+    }
+    .about-wrap {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .stats div {
+      background: #f8fafc;
+      border-radius: 12px;
+      padding: 14px;
+      text-align: center;
+    }
+    .stats strong { display: block; font-size: 1.6rem; color: #0ea5a3; }
+    .service-list, .job-list { list-style: none; }
+    .service-list li, .job-list li { padding: 12px 0; border-bottom: 1px solid #e5e7eb; }
+    .news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .badge {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0c4a6e;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 10px;
+    }
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 30px 0;
+      text-align: center;
+    }
+    @media (max-width: 900px) {
+      .hero-content, .about-wrap, .feature-grid, .product-grid, .team-grid, .news-grid, .stats { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding: 56px 0; }
+      .hero h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="#home">Flyco Shaver</a>
+        <div class="nav-links">
+          <a href="#research">R&D</a>
+          <a href="#products">Products</a>
+          <a href="#about">Company</a>
+          <a href="#service">Service</a>
+          <a href="#news">News</a>
+          <a href="#jobs">Careers</a>
+          <a href="#team">Team</a>
+        </div>
+        <a class="lang-btn" href="../index.html">中文</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div>
+        <span class="badge">Innovation · Comfort · Precision</span>
+        <h1>Flyco shavers deliver a smoother, smarter grooming experience</h1>
+        <p>Flyco focuses on user-centered design and advanced technology to create reliable personal care solutions for different skin types and daily needs.</p>
+        <div class="hero-buttons">
+          <a class="btn-primary" href="#products">Explore Products</a>
+          <a class="btn-secondary" href="#about">About Flyco</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=800&q=80" alt="Flyco shaver" />
+      </div>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="container">
+      <div class="section-title">
+        <h2>Research & Development</h2>
+        <p>With strong technical capabilities and continuous innovation, we keep improving blade performance, motor efficiency, and user comfort.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Blade Technology</h3>
+          <p>Precision-engineered blades reduce tugging and deliver a cleaner, smoother shave.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Smart Power System</h3>
+          <p>Adaptive power output ensures stable performance and a comfortable shaving experience.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Safety & Durability</h3>
+          <p>Strict testing standards help ensure battery life, reliability, and product safety.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="section-title">
+        <h2>Product Showcase</h2>
+        <p>From compact travel models to premium flagship options, Flyco offers versatile solutions for every user.</p>
+      </div>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=80" alt="Portable shaver" />
+          <h3>Portable Series</h3>
+          <p>Lightweight and easy to carry, ideal for travel and everyday convenience.</p>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?auto=format&fit=crop&w=700&q=80" alt="Flagship shaver" />
+          <h3>Flagship Series</h3>
+          <p>Designed for users seeking premium materials and advanced functionality.</p>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=80" alt="Smart shaver" />
+          <h3>Smart Series</h3>
+          <p>Combines intelligent sensing and efficient maintenance for a smoother grooming routine.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container about-wrap">
+      <div>
+        <div class="section-title" style="text-align: left; margin-bottom: 18px;">
+          <h2>Company Overview</h2>
+        </div>
+        <p>Flyco is a brand focused on personal care and small home appliances, committed to innovation and high-quality design. We continuously improve products to match changing user expectations.</p>
+        <div class="stats">
+          <div><strong>20+</strong><span>Years of Brand Experience</span></div>
+          <div><strong>100+</strong><span>Global Markets Covered</span></div>
+          <div><strong>95%</strong><span>User Satisfaction Rate</span></div>
+        </div>
+      </div>
+      <div class="info-card">
+        <h3>Brand Vision</h3>
+        <p>Putting users first, driving innovation, and delivering dependable quality.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="container">
+      <div class="section-title">
+        <h2>After-sales Service</h2>
+        <p>We provide a complete service system covering consultation, warranty support, and customer care.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="info-card">
+          <h3>Nationwide Warranty</h3>
+          <p>Coverage across the country with efficient repair and maintenance support.</p>
+        </div>
+        <div class="info-card">
+          <h3>Fast Response</h3>
+          <p>Professional customer service helps solve issues promptly and reduce waiting time.</p>
+        </div>
+        <div class="info-card">
+          <h3>Accessory Support</h3>
+          <p>Original parts and maintenance guidance help extend the product lifespan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-title">
+        <h2>News & Activities</h2>
+        <p>Stay updated on product launches, user events, and brand initiatives that reflect our values.</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-card">
+          <span class="badge">Brand News</span>
+          <h3>Flyco launches a new generation of shavers</h3>
+          <p>Designed to offer stronger performance and a gentler grooming experience.</p>
+        </div>
+        <div class="news-card">
+          <span class="badge">Online Event</span>
+          <h3>User experience week begins</h3>
+          <p>Interactive feedback activities help us continuously improve product quality.</p>
+        </div>
+        <div class="news-card">
+          <span class="badge">Community Action</span>
+          <h3>Brand supports wellness and lifestyle initiatives</h3>
+          <p>Promoting healthier routines through practical and meaningful engagement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jobs">
+    <div class="container">
+      <div class="section-title">
+        <h2>Careers</h2>
+        <p>We welcome people who are passionate about innovation and ready to grow with the brand.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="info-card">
+          <h3>R&D Engineer</h3>
+          <ul class="job-list">
+            <li>Design and optimize product structure and performance</li>
+            <li>Explore new technologies and improve quality standards</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>Product Manager</h3>
+          <ul class="job-list">
+            <li>Gather user insights and shape product strategies</li>
+            <li>Coordinate cross-functional product development</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>Brand Operations</h3>
+          <ul class="job-list">
+            <li>Plan campaigns and strengthen brand communication</li>
+            <li>Increase user engagement and market visibility</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Team</h2>
+        <p>The team combines expertise, dedication, and shared vision to support long-term growth.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <h3>Kunzhou Bao</h3>
+          <p>Leads strategy planning and team coordination to improve project execution.</p>
+        </div>
+        <div class="team-card">
+          <h3>Wenzhuo Huang</h3>
+          <p>Focuses on product design optimization and user experience research.</p>
+        </div>
+        <div class="team-card">
+          <h3>Fuwen Wei</h3>
+          <p>Supports market analysis and brand promotion strategies.</p>
+        </div>
+        <div class="team-card">
+          <h3>Luoqiang Huang</h3>
+          <p>Responsible for technology development and product performance testing.</p>
+        </div>
+        <div class="team-card">
+          <h3>Yixian Li</h3>
+          <p>Focuses on customer service and after-sales system improvement.</p>
+        </div>
+        <div class="team-card">
+          <h3>Zhiguang Hu</h3>
+          <p>Handles content operations and event planning to strengthen brand interaction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Flyco Shaver · Making every shave smoother and more comfortable</p>
+    </div>
+  </footer>
+</body>
+</html>

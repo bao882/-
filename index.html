@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>飞科剃须刀｜品牌官网</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.7;
+      color: #1f2937;
+      background: #f7f9fc;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1120px, 92%); margin: 0 auto; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.95);
+      border-bottom: 1px solid #e5e7eb;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+    }
+    .logo { font-size: 1.2rem; font-weight: 700; color: #0f172a; }
+    .nav-links { display: flex; gap: 18px; }
+    .nav-links a {
+      color: #475569;
+      font-size: 0.95rem;
+    }
+    .lang-btn {
+      background: #0f172a;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+    .hero {
+      background: linear-gradient(90deg, #eef7ff 0%, #fdf7ea 100%);
+      padding: 80px 0;
+    }
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      line-height: 1.2;
+      margin-bottom: 18px;
+      color: #0f172a;
+    }
+    .hero p { color: #475569; font-size: 1rem; }
+    .hero-buttons { margin-top: 22px; display: flex; gap: 12px; }
+    .btn-primary, .btn-secondary {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .btn-primary { background: #0ea5a3; color: #fff; }
+    .btn-secondary { background: #fff; color: #0f172a; border: 1px solid #d1d5db; }
+    .hero-card {
+      background: #fff;
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+      text-align: center;
+    }
+    .hero-card img, .product-card img { max-width: 100%; }
+    section { padding: 72px 0; }
+    .section-title {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .section-title h2 {
+      font-size: 2rem;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    .section-title p {
+      color: #64748b;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .feature-grid, .product-grid, .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .feature-card, .product-card, .team-card, .news-card, .info-card {
+      background: #fff;
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+    .feature-card h3, .product-card h3, .team-card h3, .news-card h3, .info-card h3 {
+      margin-bottom: 10px;
+      color: #0f172a;
+    }
+    .about-wrap {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .stats div {
+      background: #f8fafc;
+      border-radius: 12px;
+      padding: 14px;
+      text-align: center;
+    }
+    .stats strong { display: block; font-size: 1.6rem; color: #0ea5a3; }
+    .service-list, .job-list { list-style: none; }
+    .service-list li, .job-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .badge {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0c4a6e;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 10px;
+    }
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 30px 0;
+      text-align: center;
+    }
+    @media (max-width: 900px) {
+      .hero-content, .about-wrap, .feature-grid, .product-grid, .team-grid, .news-grid, .stats { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding: 56px 0; }
+      .hero h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="#home">飞科剃须刀</a>
+        <div class="nav-links">
+          <a href="#research">研发</a>
+          <a href="#products">产品展示</a>
+          <a href="#about">公司概况</a>
+          <a href="#service">售后服务</a>
+          <a href="#news">新闻与活动</a>
+          <a href="#jobs">招贤纳士</a>
+          <a href="#team">团队介绍</a>
+        </div>
+        <a class="lang-btn" href="en/index.html">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div>
+        <span class="badge">科技引领 · 舒适剃净</span>
+        <h1>飞科剃须刀，开启更轻松的每一次剃须体验</h1>
+        <p>飞科始终以用户需求为核心，融合先进科技、舒适设计与高效性能，打造适合不同肤质与场景的剃须解决方案。</p>
+        <div class="hero-buttons">
+          <a class="btn-primary" href="#products">查看产品</a>
+          <a class="btn-secondary" href="#about">了解品牌</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=800&q=80" alt="飞科剃须刀产品展示" />
+      </div>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="container">
+      <div class="section-title">
+        <h2>研发实力</h2>
+        <p>依托长期积累的研发能力，我们持续优化刀头技术、动力系统与智能体验，让每一次剃须都更精准、更安心。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>刀头科技</h3>
+          <p>采用高精度刀头设计，减少拉扯感，让肌肤更平滑、剃净更彻底。</p>
+        </div>
+        <div class="feature-card">
+          <h3>智能动力系统</h3>
+          <p>根据不同肤质与力度，提供稳定、持久的动力输出，提升使用舒适度。</p>
+        </div>
+        <div class="feature-card">
+          <h3>安全与耐用</h3>
+          <p>经过严格测试与质量控制，确保电池寿命、耐用性与安全性达到高标准。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="section-title">
+        <h2>产品展示</h2>
+        <p>从便携型到高端旗舰，飞科剃须刀为不同需求的用户提供多样化选择。</p>
+      </div>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=80" alt="便携剃须刀" />
+          <h3>便携系列</h3>
+          <p>轻巧便携，适合日常出差与旅行使用，保持高效剃净体验。</p>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?auto=format&fit=crop&w=700&q=80" alt="旗舰剃须刀" />
+          <h3>旗舰系列</h3>
+          <p>融合多功能设计与高端材质，为追求极致体验的用户打造。</p>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=80" alt="智能剃须刀" />
+          <h3>智能系列</h3>
+          <p>内置智能感应与高效清洁方案，提升使用舒适度与维护便利性。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container about-wrap">
+      <div>
+        <div class="section-title" style="text-align: left; margin-bottom: 18px;">
+          <h2>公司概况</h2>
+        </div>
+        <p>飞科作为一家专注于个人护理与小家电研发的品牌，始终坚持以科技创新驱动产品升级。我们不断探索更符合用户习惯的设计理念，将高品质生活体验带给每一位消费者。</p>
+        <div class="stats">
+          <div><strong>20+</strong><span>年品牌积累</span></div>
+          <div><strong>100+</strong><span>全球市场覆盖</span></div>
+          <div><strong>95%</strong><span>用户满意度</span></div>
+        </div>
+      </div>
+      <div class="info-card">
+        <h3>品牌理念</h3>
+        <p>以用户体验为中心，以创新设计为引擎，以可靠品质为保障。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="container">
+      <div class="section-title">
+        <h2>售后服务</h2>
+        <p>我们建立完善的售前咨询、售中保障与售后支持体系，确保用户获得安心的使用体验。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="info-card">
+          <h3>全国联保</h3>
+          <p>覆盖全国的服务网络，提供便捷的维修与保修支持。</p>
+        </div>
+        <div class="info-card">
+          <h3>快速响应</h3>
+          <p>客服团队提供专业咨询与高效问题处理，缩短用户等待时间。</p>
+        </div>
+        <div class="info-card">
+          <h3>配件支持</h3>
+          <p>提供原装配件与维护建议，延长产品使用寿命。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-title">
+        <h2>新闻与活动</h2>
+        <p>关注品牌动态与用户活动，了解飞科与时俱进的创新成果与公益互动。</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-card">
+          <span class="badge">品牌新闻</span>
+          <h3>飞科发布新一代剃须刀系列</h3>
+          <p>融合更强动力与更亲肤设计，进一步提升剃须舒适度。</p>
+        </div>
+        <div class="news-card">
+          <span class="badge">线上活动</span>
+          <h3>用户体验分享周正式开启</h3>
+          <p>通过互动活动与体验反馈，持续优化产品与服务质量。</p>
+        </div>
+        <div class="news-card">
+          <span class="badge">公益行动</span>
+          <h3>品牌携手公益组织推进关爱行动</h3>
+          <p>关注生活细节，推动健康与舒适生活方式的普及。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jobs">
+    <div class="container">
+      <div class="section-title">
+        <h2>招贤纳士</h2>
+        <p>我们欢迎热爱创新、勇于突破的伙伴加入，共同打造更具影响力的品牌未来。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="info-card">
+          <h3>研发工程师</h3>
+          <ul class="job-list">
+            <li>负责产品结构设计与技术优化</li>
+            <li>关注新技术应用与质量提升</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>产品经理</h3>
+          <ul class="job-list">
+            <li>挖掘用户需求并推动产品规划</li>
+            <li>协调市场、研发与设计资源</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>品牌运营</h3>
+          <ul class="job-list">
+            <li>负责品牌宣传与活动策划</li>
+            <li>提升用户互动与市场影响力</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="container">
+      <div class="section-title">
+        <h2>团队介绍</h2>
+        <p>我们的团队由具备专业能力与共同使命感的成员组成，共同推动品牌成长。</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <h3>包坤宙</h3>
+          <p>负责整体战略规划与团队协同，推动项目执行效率与品牌发展。</p>
+        </div>
+        <div class="team-card">
+          <h3>黄文卓</h3>
+          <p>专注产品设计优化与用户体验研究，提升产品竞争力。</p>
+        </div>
+        <div class="team-card">
+          <h3>韦复文</h3>
+          <p>负责市场分析与品牌推广，为产品传播提供策略支持。</p>
+        </div>
+        <div class="team-card">
+          <h3>黄罗强</h3>
+          <p>负责技术研发与产品性能测试，保障产品稳定性与品质。</p>
+        </div>
+        <div class="team-card">
+          <h3>黎乙贤</h3>
+          <p>专注客户服务与售后体系建设，提升用户满意度。</p>
+        </div>
+        <div class="team-card">
+          <h3>胡之光</h3>
+          <p>负责内容运营与活动策划，推动品牌在线上线下的沟通与互动。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 飞科剃须刀 · 让每一次剃须都更轻松、更舒适</p>
+    </div>
+  </footer>
+</body>
+</html>
